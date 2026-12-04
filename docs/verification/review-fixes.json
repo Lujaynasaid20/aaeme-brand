@@ -1,0 +1,9 @@
+{
+  "productCategory": "breadcrumb",
+  "textarea": {
+    "font": "Geist, \"Segoe UI\", sans-serif",
+    "caret": "rgb(55, 32, 68)",
+    "outline": "solid"
+  },
+  "consoleErrors": []
+}

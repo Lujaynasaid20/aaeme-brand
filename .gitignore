@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+.sites-local/
+.sites-runtime/
+.npm-cache/
+.aeme-preview/
+
+# Local design exploration and browser verification artifacts.
+.scratch/homepage-exploration/
+.scratch/storefront-features/
+.scratch/categories/
+.scratch/button-colors/
+.scratch/*.mjs
+.scratch/*.py
+.scratch/*qa-body.txt
+.impeccable/config.local.json
+*.log
+Thumbs.db
+.DS_Store

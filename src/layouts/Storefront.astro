@@ -1,0 +1,13 @@
+---
+import '../styles/global.css';
+import '../styles/pages.css';
+import { renderStorefront, renderHead, type Page } from '../components/storefront.ts';
+interface Props { page: Page; }
+const { page } = Astro.props;
+---
+<!doctype html>
+<html lang="en"><head><Fragment set:html={renderHead(page)} /></head><body data-theme="play">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <Fragment set:html={renderStorefront(page)} />
+  <script>import '../scripts/storefront';</script>
+</body></html>

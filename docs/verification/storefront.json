@@ -1,0 +1,25 @@
+{
+  "results": [
+    "Shop: search, category, price ordering, availability and reset",
+    "Product variants/gallery and cart quantities; checkout validation, delivery total, receipt, stock reservation and persisted order",
+    "My account: persisted profile, saved/editable address, order history; wishlist save/remove",
+    "Admin: order status, product edit/create/delete, catalog propagation, collection create/delete, settings save"
+  ],
+  "pages": [
+    "home",
+    "shop",
+    "collections",
+    "product",
+    "wishlist",
+    "cart",
+    "checkout",
+    "account",
+    "about",
+    "admin"
+  ],
+  "widths": [
+    375,
+    1440
+  ],
+  "consoleErrors": []
+}

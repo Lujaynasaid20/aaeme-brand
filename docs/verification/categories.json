@@ -1,0 +1,12 @@
+{
+  "results": [
+    "12 categories and 36 audience links; combined category/audience filters and reset; existing custom categories preserved; admin validation, assignment and reload persistence; product audience links"
+  ],
+  "widths": [
+    375,
+    768,
+    1024,
+    1440
+  ],
+  "consoleErrors": []
+}

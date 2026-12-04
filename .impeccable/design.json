@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T22:31:31.687068+00:00",
+  "title": "Design System: Aeme Play",
+  "extensions": {
+    "scope": {
+      "status": "Play selected by the user and integrated",
+      "appliesTo": "Ten storefront pages and the local admin demo",
+      "frontmatterSource": "DESIGN.md",
+      "productionIntegration": true,
+      "sources": [
+        "src/styles/global.css",
+        "src/styles/pages.css",
+        "src/components/storefront.ts",
+        "src/layouts/Storefront.astro",
+        "src/data/presentation.ts",
+        "src/data/store.ts",
+        "src/scripts/storefront.ts"
+      ]
+    },
+    "colorMeta": {
+      "play-plum": {
+        "role": "primary",
+        "displayName": "Play Plum",
+        "canonical": "#372044",
+        "tonalRamp": [
+          "oklch(15% 0.0415 312.2)",
+          "oklch(26% 0.0692 312.2)",
+          "oklch(37% 0.0692 312.2)",
+          "oklch(48% 0.0692 312.2)",
+          "oklch(59% 0.0692 312.2)",
+          "oklch(70% 0.0692 312.2)",
+          "oklch(83% 0.0471 312.2)",
+          "oklch(95% 0.0138 312.2)"
+        ]
+      },
+      "play-lime": {
+        "role": "primary",
+        "displayName": "Play Lime",
+        "canonical": "#d5f579",
+        "tonalRamp": [
+          "oklch(15% 0.0928 121.5)",
+          "oklch(26% 0.1546 121.5)",
+          "oklch(37% 0.1546 121.5)",
+          "oklch(48% 0.1546 121.5)",
+          "oklch(59% 0.1546 121.5)",
+          "oklch(70% 0.1546 121.5)",
+          "oklch(83% 0.1051 121.5)",
+          "oklch(95% 0.0309 121.5)"
+        ]
+      },
+      "play-lime-hover": {
+        "role": "primary",
+        "displayName": "Play Lime Hover",
+        "canonical": "#c6eb61",
+        "tonalRamp": [
+          "oklch(15% 0.1013 122.5)",
+          "oklch(26% 0.1688 122.5)",
+          "oklch(37% 0.1688 122.5)",
+          "oklch(48% 0.1688 122.5)",
+          "oklch(59% 0.1688 122.5)",
+          "oklch(70% 0.1688 122.5)",
+          "oklch(83% 0.1148 122.5)",
+          "oklch(95% 0.0338 122.5)"
+        ]
+      },
+      "play-lavender": {
+        "role": "secondary",
+        "displayName": "Play Lavender",
+        "canonical": "#e9dcf6",
+        "tonalRamp": [
+          "oklch(15% 0.0225 308.0)",
+          "oklch(26% 0.0376 308.0)",
+          "oklch(37% 0.0376 308.0)",
+          "oklch(48% 0.0376 308.0)",
+          "oklch(59% 0.0376 308.0)",
+          "oklch(70% 0.0376 308.0)",
+          "oklch(83% 0.0255 308.0)",
+          "oklch(95% 0.0075 308.0)"
+        ]
+      },
+      "play-muted": {
+        "role": "neutral",
+        "displayName": "Play Muted",
+        "canonical": "#695675",
+        "tonalRamp": [
+          "oklch(15% 0.0323 312.1)",
+          "oklch(26% 0.0538 312.1)",
+          "oklch(37% 0.0538 312.1)",
+          "oklch(48% 0.0538 312.1)",
+          "oklch(59% 0.0538 312.1)",
+          "oklch(70% 0.0538 312.1)",
+          "oklch(83% 0.0366 312.1)",
+          "oklch(95% 0.0108 312.1)"
+        ]
+      },
+      "play-line": {
+        "role": "neutral",
+        "displayName": "Play Line",
+        "canonical": "#d8cbe0",
+        "tonalRamp": [
+          "oklch(15% 0.0191 312.8)",
+          "oklch(26% 0.0319 312.8)",
+          "oklch(37% 0.0319 312.8)",
+          "oklch(48% 0.0319 312.8)",
+          "oklch(59% 0.0319 312.8)",
+          "oklch(70% 0.0319 312.8)",
+          "oklch(83% 0.0217 312.8)",
+          "oklch(95% 0.0064 312.8)"
+        ]
+      },
+      "play-soft": {
+        "role": "neutral",
+        "displayName": "Play Soft",
+        "canonical": "#eee5f5",
+        "tonalRamp": [
+          "oklch(15% 0.0140 310.7)",
+          "oklch(26% 0.0234 310.7)",
+          "oklch(37% 0.0234 310.7)",
+          "oklch(48% 0.0234 310.7)",
+          "oklch(59% 0.0234 310.7)",
+          "oklch(70% 0.0234 310.7)",
+          "oklch(83% 0.0159 310.7)",
+          "oklch(95% 0.0047 310.7)"
+        ]
+      },
+      "play-stroke": {
+        "role": "neutral",
+        "displayName": "Play Stroke",
+        "canonical": "#947ba8",
+        "tonalRamp": [
+          "oklch(15% 0.0433 309.6)",
+          "oklch(26% 0.0721 309.6)",
+          "oklch(37% 0.0721 309.6)",
+          "oklch(48% 0.0721 309.6)",
+          "oklch(59% 0.0721 309.6)",
+          "oklch(70% 0.0721 309.6)",
+          "oklch(83% 0.0490 309.6)",
+          "oklch(95% 0.0144 309.6)"
+        ]
+      },
+      "lavender-pale": {
+        "role": "secondary",
+        "displayName": "Lavender Pale",
+        "canonical": "#f3eafa",
+        "tonalRamp": [
+          "oklch(15% 0.0140 310.7)",
+          "oklch(26% 0.0233 310.7)",
+          "oklch(37% 0.0233 310.7)",
+          "oklch(48% 0.0233 310.7)",
+          "oklch(59% 0.0233 310.7)",
+          "oklch(70% 0.0233 310.7)",
+          "oklch(83% 0.0158 310.7)",
+          "oklch(95% 0.0047 310.7)"
+        ]
+      },
+      "warm-white": {
+        "role": "neutral",
+        "displayName": "Warm White",
+        "canonical": "#fffdfd",
+        "tonalRamp": [
+          "oklch(15% 0.0013 17.2)",
+          "oklch(26% 0.0021 17.2)",
+          "oklch(37% 0.0021 17.2)",
+          "oklch(48% 0.0021 17.2)",
+          "oklch(59% 0.0021 17.2)",
+          "oklch(70% 0.0021 17.2)",
+          "oklch(83% 0.0014 17.2)",
+          "oklch(95% 0.0004 17.2)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.9)",
+          "oklch(26% 0.0000 89.9)",
+          "oklch(37% 0.0000 89.9)",
+          "oklch(48% 0.0000 89.9)",
+          "oklch(59% 0.0000 89.9)",
+          "oklch(70% 0.0000 89.9)",
+          "oklch(83% 0.0000 89.9)",
+          "oklch(95% 0.0000 89.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Geist display",
+        "purpose": "Bold tightly set main headline."
+      },
+      "display-emphasis": {
+        "displayName": "Newsreader emphasis",
+        "purpose": "Italic contrast within the main headline."
+      },
+      "wordmark": {
+        "displayName": "Newsreader wordmark",
+        "purpose": "Inherited Aeme serif identity."
+      },
+      "body": {
+        "displayName": "Geist body",
+        "purpose": "Readable descriptions and shopping controls."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Catalog and content hierarchy."
+      },
+      "control": {
+        "displayName": "Action label",
+        "purpose": "Primary shopping action text."
+      },
+      "product-caption": {
+        "displayName": "Product caption",
+        "purpose": "Visible names and prices."
+      }
+    },
+    "shadows": [
+      {
+        "name": "play-card",
+        "value": "0 12px 28px rgba(55,32,68,.08)",
+        "purpose": "Soft lift beneath tilted mood-board cards."
+      },
+      {
+        "name": "dialog",
+        "value": "0 24px 80px rgba(10,15,30,.22)",
+        "purpose": "Separate modal shopping tasks from the page."
+      },
+      {
+        "name": "toast",
+        "value": "0 8px 24px rgba(0,0,0,.14)",
+        "purpose": "Transient shopping feedback."
+      },
+      {
+        "name": "mobile-menu",
+        "value": "0 12px 24px rgba(55,32,68,.08)",
+        "purpose": "Soft separation beneath expanded mobile navigation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Shared reveal and transform easing."
+      },
+      {
+        "name": "dialog-in",
+        "value": "220ms",
+        "purpose": "Product dialog entrance."
+      },
+      {
+        "name": "press-scale",
+        "value": "0.97",
+        "purpose": "Immediate control press feedback."
+      },
+      {
+        "name": "product-image",
+        "value": "240ms",
+        "purpose": "Small image enlargement on fine-pointer hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "intermediate",
+        "value": "1150px"
+      },
+      {
+        "name": "page-intermediate",
+        "value": "1100px"
+      },
+      {
+        "name": "mobile",
+        "value": "800px"
+      },
+      {
+        "name": "compact",
+        "value": "480px"
+      }
+    ],
+    "accessibility": {
+      "focusOutline": "3px solid #372044",
+      "focusOffset": "4px",
+      "coreControlMinimumHeight": "44px",
+      "states": "Mood and wishlist buttons use aria-pressed; variants, delivery, and simulated payment use native radio inputs; filters use labeled fields; menu uses aria-expanded and current page links use aria-current.",
+      "announcements": "Shop counts, mood description, form feedback, newsletter status, and toast announce updates.",
+      "dialogs": "Labeled native search, admin editor, and information dialogs with close buttons and Escape dismissal; product/cart/checkout/account use full pages.",
+      "reducedMotion": "Animations and transitions removed; smooth scrolling disabled.",
+      "reducedTransparency": "Solid header without blur.",
+      "increasedContrast": "Stronger header divider and secondary text.",
+      "formNormalization": "Buttons, inputs, selects, and textareas inherit typography and receive visible focus; input and textarea carets use the theme accent."
+    },
+    "provenance": {
+      "manifest": "public/assets/provenance.json",
+      "generator": "Native image_gen imagegen tool",
+      "usedAsset": {
+        "file": "public/assets/catalog-sheet.png",
+        "width": 1774,
+        "height": 887,
+        "columns": 4,
+        "rows": 2
+      },
+      "disclosure": "Illustrative catalog concepts; not actual Aeme inventory.",
+      "fonts": {
+        "directory": "public/assets/fonts/",
+        "files": [
+          "geist-latin.woff2",
+          "newsreader-latin.woff2",
+          "newsreader-latin-italic.woff2"
+        ],
+        "license": "OFL.txt; SIL Open Font License 1.1",
+        "manifest": "public/assets/fonts/provenance.json",
+        "loading": "Local variable @font-face; font-display swap; Geist preloaded.",
+        "availabilityException": "Newsreader was the only cached licensed variable serif with normal and italic available under restricted network conditions. It preserves inherited serif contrast; exception to Impeccable's default-font warning, not a standing preference for unrelated designs."
+      },
+      "tonalRamps": "Synthesized display metadata only; not implemented palette tokens."
+    },
+    "layout": {
+      "containerMaximum": "1680px",
+      "desktopGutter": "4.2%",
+      "mobileGutter": "5%",
+      "catalogColumns": {
+        "desktop": 4,
+        "mobile": 2
+      },
+      "moodBoard": {
+        "columns": "1.85fr 1fr",
+        "rows": "First piece spans two rows beside two smaller products.",
+        "gap": "20px desktop; 18px mobile",
+        "rotations": "-4deg, 5deg, 3deg",
+        "narrowBehavior": "Moves beneath headline and mood controls."
+      },
+      "newsletter": "Two columns; one column at 800px; full-width submit at 480px.",
+      "pageContainerMaximum": "1540px",
+      "pageSurfaces": {
+        "product": "Full page; gallery beside details, stacked at 800px.",
+        "cartCheckout": "Full pages with adjacent order summaries; single column and static summaries at 800px.",
+        "account": "Orders, profile, and addresses page tabs.",
+        "forms": "Two-column grids become one column at 480px.",
+        "collections": "Four collection tiles become two at 1100px."
+      },
+      "admin": {
+        "mode": "Operate",
+        "world": "Existing Play fonts and colors; aligned tables, labeled fields, quiet metric cards.",
+        "desktop": "Sidebar beside task content; four metric columns.",
+        "intermediate": "Narrower sidebar and two metric columns at 1100px.",
+        "mobile": "Navigation wraps above content at 800px; tables scroll within containers."
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary shopping action",
+      "kind": "button",
+      "refersTo": "primary-button",
+      "description": "Observed storefront action, reproduced with bundled Geist.",
+      "html": "<button class=\"ds-action\">Explore the edit</button>",
+      "css": "@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/geist-latin.woff2') format('woff2')}.ds-action{font:650 14px 'Geist','Segoe UI',sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:16px 26px;border:0;border-radius:99px;background:#d5f579;color:#372044;cursor:pointer;transition:background 160ms ease-out,transform 140ms cubic-bezier(.16,1,.3,1)}.ds-action:hover{background:#c6eb61}.ds-action:focus-visible{outline:3px solid #372044;outline-offset:4px}.ds-action:active{transform:scale(.97)}@media(prefers-reduced-motion:reduce){.ds-action{transition:none}}"
+    },
+    {
+      "name": "Play mood chip",
+      "kind": "chip",
+      "refersTo": "mood-selected",
+      "description": "Selected mood is explicit; all moods remain clickable.",
+      "html": "<button class=\"ds-mood\" aria-pressed=\"true\">Everyday</button>",
+      "css": "@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/geist-latin.woff2') format('woff2')}.ds-mood{font:13px 'Geist','Segoe UI',sans-serif;min-height:44px;padding:11px 17px;border:1px solid #372044;border-radius:99px;background:#372044;color:white;cursor:pointer;transition:background 140ms ease-out}.ds-mood:hover{background:#372044}.ds-mood:focus-visible{outline:3px solid #372044;outline-offset:4px}.ds-mood:active{transform:scale(.97)}"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "Labeled search control, shown with selected Play colors.",
+      "html": "<label class=\"ds-search\">Search products<input placeholder=\"Try shirt or jewelry\"></label>",
+      "css": "@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/geist-latin.woff2') format('woff2')}.ds-search{display:block;font:13px 'Geist','Segoe UI',sans-serif;color:#372044}.ds-search input{display:block;margin-top:10px;width:100%;padding:16px;border:1px solid #d8cbe0;border-radius:0;background:#eee5f5;color:#372044;font:16px 'Geist','Segoe UI',sans-serif;caret-color:#372044}.ds-search input:hover{border-color:#d8cbe0}.ds-search input:focus-visible{outline:3px solid #372044;outline-offset:4px}"
+    },
+    {
+      "name": "Desktop navigation",
+      "kind": "nav",
+      "description": "Shared page navigation with current-page state and selected Play styling.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"/\" aria-current=\"page\">Home</a><a href=\"/shop/\">Shop</a><a href=\"/collections/\">Collections</a><a href=\"/about/\">About</a></nav>",
+      "css": "@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/geist-latin.woff2') format('woff2')}.ds-nav{display:flex;flex-wrap:wrap;gap:25px;color:#372044;font:600 14px 'Geist','Segoe UI',sans-serif}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;padding:14px 0;color:inherit;text-decoration:none}.ds-nav a:hover{text-decoration:underline;text-underline-offset:5px}.ds-nav a:focus-visible{outline:3px solid #372044;outline-offset:4px}.ds-nav a[aria-current=\"page\"]{text-decoration:underline;text-underline-offset:8px}"
+    },
+    {
+      "name": "Product card",
+      "kind": "card",
+      "description": "Local illustration and visible name/price link to a full product page.",
+      "html": "<article class=\"ds-card\"><a class=\"ds-photo\" href=\"/product/?id=linen-shirt\" aria-label=\"View The Everyday Shirt\"></a><div class=\"ds-caption\"><a href=\"/product/?id=linen-shirt\">The Everyday Shirt</a><span>$68</span></div><p>Soft ivory</p></article>",
+      "css": "@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/geist-latin.woff2') format('woff2')}.ds-card{width:240px;color:#372044;font:14px/1.5 'Geist','Segoe UI',sans-serif}.ds-photo{border-radius:14px;display:block;width:100%;aspect-ratio:1;border:0;background:#f0ede8 url('/assets/catalog-sheet.png') 0 0/400% 200%;cursor:pointer}.ds-caption{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:17px}.ds-caption a{min-height:44px;padding:0;border:0;background:none;color:inherit;font:600 14px/1.5 'Geist','Segoe UI',sans-serif;text-align:left;cursor:pointer}.ds-caption span{font-variant-numeric:tabular-nums}.ds-card p{margin:1px 0 0;color:#695675;font-size:13px}.ds-photo:hover{transform:scale(1.025)}.ds-caption a:hover{color:#372044}.ds-card a:focus-visible{outline:3px solid #372044;outline-offset:4px}.ds-caption a{display:inline-flex;align-items:center;text-decoration:none}",
+      "refersTo": "product-card"
+    },
+    {
+      "name": "Newsletter submit",
+      "kind": "button",
+      "refersTo": "newsletter-submit",
+      "description": "Square plum action attached to the preview signup field.",
+      "html": "<button class=\"ds-newsletter-submit\">Keep me close</button>",
+      "css": "@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/geist-latin.woff2') format('woff2')}.ds-newsletter-submit{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:15px 20px;border:0;background:#372044;color:white;font:13px 'Geist','Segoe UI',sans-serif;cursor:pointer}.ds-newsletter-submit:hover{background:#372044}.ds-newsletter-submit:focus-visible{outline:3px solid #372044;outline-offset:4px}"
+    },
+    {
+      "name": "Shoppable styling board",
+      "kind": "custom",
+      "description": "Three independent product links in the selected asymmetrical grid; first piece spans two rows.",
+      "html": "<div class=\"ds-board\" aria-label=\"Shoppable mood board\"><a class=\"ds-piece ds-piece-0\" href=\"/product/?id=linen-shirt\"><span class=\"ds-piece-photo\" style=\"background-position:0 0\"></span><span class=\"ds-piece-label\"><strong>The Everyday Shirt</strong><span>$68</span></span></a><a class=\"ds-piece ds-piece-1\" href=\"/product/?id=gold-hoops\"><span class=\"ds-piece-photo\" style=\"background-position:33.3333% 0\"></span><span class=\"ds-piece-label\"><strong>Solstice Hoops</strong><span>$38</span></span></a><a class=\"ds-piece ds-piece-2\" href=\"/product/?id=lip-color\"><span class=\"ds-piece-photo\" style=\"background-position:66.6667% 0\"></span><span class=\"ds-piece-label\"><strong>Soft Tint Lip Color</strong><span>$24</span></span></a></div>",
+      "css": "@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/geist-latin.woff2') format('woff2')}.ds-board{display:grid;grid-template-columns:1.85fr 1fr;gap:20px;align-items:center;width:min(100%,540px)}.ds-piece{display:block;width:100%;padding:0;border:0;border-radius:14px;overflow:hidden;background:#f6f1ec;color:#372044;box-shadow:0 12px 28px rgba(55,32,68,.08);text-align:left;cursor:pointer;transition:transform 220ms cubic-bezier(.16,1,.3,1)}.ds-piece-0{grid-column:1;grid-row:1/span 2;transform:rotate(-4deg)}.ds-piece-1{grid-column:2;grid-row:1;transform:rotate(5deg)}.ds-piece-2{grid-column:2;grid-row:2;transform:rotate(3deg)}.ds-piece-photo{display:block;width:100%;aspect-ratio:1;background-image:url('/assets/catalog-sheet.png');background-size:400% 200%;background-repeat:no-repeat}.ds-piece-label{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:14px;background:#fffdfd;font:12px 'Geist','Segoe UI',sans-serif}.ds-piece-label strong{font-weight:600}.ds-piece:hover{transform:rotate(0) translateY(-4px)}.ds-piece:focus-visible{outline:3px solid #372044;outline-offset:4px}@media(max-width:800px){.ds-board{gap:18px}}@media(prefers-reduced-motion:reduce){.ds-piece{transition:none}}.ds-piece{text-decoration:none}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Play",
+    "overview": "Play is the user-selected visual direction, integrated into the Aeme storefront. Lavender fields, deep plum ink, lime actions, generous sans lettering, and serif emphasis make clothing, jewelry, and beauty feel approachable and expressive. Curved product surfaces and a lightly rotated styling board give the assortment personality while shopping controls remain familiar.\n\nThis record describes the selected implementation in `src/styles/global.css`, `src/styles/pages.css`, `src/components/storefront.ts`, `src/layouts/Storefront.astro`, and `src/data/presentation.ts`. The same Play world extends across the ten storefront pages and the openly labeled local admin demo.",
+    "keyCharacteristics": [
+      "Lavender and warm-white surfaces with strong plum text.",
+      "Lime pill actions and explicit selected moods.",
+      "Large Geist headlines with Newsreader italic contrast.",
+      "Asymmetrical styling imagery beside orderly product grids."
+    ],
+    "rules": [
+      {
+        "name": "The Plum Ink Rule",
+        "body": "Text and interaction states remain tied to the selected plum/lavender/lime palette.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do preserve the approved lavender/plum/lime palette and Geist/Newsreader relationship.",
+      "Do keep mood cards readable and separately shoppable when imagery rotates.",
+      "Do preserve keyboard focus, labeled controls, mobile shopping actions, and reduced-motion behavior.",
+      "Do ship local assets with their provenance and font license notices."
+    ],
+    "donts": [
+      "Don't import the discarded comparison palettes or prototype picker into the selected storefront.",
+      "Don't hide prices, sizes, or important shopping actions behind hover on mobile.",
+      "Don't imply connected checkout, payments, live inventory, or newsletter delivery."
+    ]
+  }
+}

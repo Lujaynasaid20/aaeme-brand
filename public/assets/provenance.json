@@ -1,0 +1,36 @@
+{
+  "source": {
+    "purpose": "Illustrative campaign and catalog concepts for isolated homepage prototypes. These images do not represent actual Aeme inventory.",
+    "generator": "Native image_gen imagegen tool",
+    "assets": [
+      {
+        "file": "hero-campaign.png",
+        "width": 1536,
+        "height": 1024,
+        "prompt": "Use case: photorealistic-natural\nAsset type: illustrative fashion campaign photograph for an isolated ecommerce homepage prototype\nPrimary request: Create one exceptional wide 3:2 editorial fashion photograph of a young adult Black woman wearing a relaxed pale blue cotton shirt and dark charcoal tailored trousers, with sculptural gold earrings.\nScene/backdrop: A sunlit modern architectural studio with rich cobalt-blue walls, an architectural opening, and clean geometric planes.\nSubject: One young adult Black woman with natural skin texture and poised, effortless confidence; relaxed fashion editorial pose, approximately from mid-thigh up, with the shirt and jewelry clearly visible.\nStyle/medium: High-end realistic editorial fashion photography, tactile cotton, convincing tailoring, authentic natural skin, subtle photographic grain.\nComposition/framing: Landscape 3:2, generous spatial composition with room around the model and architecture; suitable for flexible left/right cropping in a large website hero. Do not crop head or hands awkwardly.\nLighting/mood: Strong beautiful sunlight, crisp architectural shadows, warm skin tones, cool blue architecture, sophisticated contemporary campaign mood.\nConstraints: No text, no logos, no watermark, no typography, no interface, no collage. Illustrative campaign imagery only, not a representation of an actual catalog product."
+      },
+      {
+        "file": "catalog-sheet.png",
+        "width": 1774,
+        "height": 887,
+        "prompt": "Use case: product-mockup\nAsset type: precisely aligned ecommerce catalog contact sheet for a homepage prototype\nPrimary request: Create a single landscape image containing EXACTLY EIGHT separate photorealistic ecommerce studio product photos in a rigorously aligned 4-column by 2-row rectangular grid. Each cell must occupy exactly one quarter of the canvas width and exactly one half of its height. Straight vertical divisions at 25%, 50%, 75%; horizontal division at 50%. Edge-to-edge photographs, no gutters, no frames, no border lines.\nCell contents, in exact order:\nTop row, left to right: (1) ivory cotton button-up shirt hanging neatly on a simple hanger, entire shirt visible; (2) a pair of sculptural polished gold hoop earrings, complete jewelry visible; (3) a rosewood colored lipstick in a refined unbranded neutral case, complete tube and lipstick visible; (4) an elegant black dress hanging neatly, entire dress visible.\nBottom row, left to right: (5) a fine layered gold necklace laid in a graceful arrangement, complete necklace visible; (6) an amber glass skincare serum bottle with a dropper cap, no label, entire bottle visible; (7) a sandstone beige oversized blazer hanging neatly, entire blazer visible; (8) an oat-colored knit sweater folded or hanging neatly, entire sweater visible.\nStyle/medium: Beautiful realistic luxury ecommerce studio photography, tactile fabric, believable metals and cosmetics, soft diffused shadows, consistent pale warm neutral backgrounds within every cell.\nComposition/framing: Wide landscape 2:1 overall canvas, exactly four columns and two rows of equal rectangular cells. Products are centered with generous breathing room INSIDE each cell, every product fully contained within its own cell, no object crossing boundaries. Each cell works as an independent portrait product card crop.\nLighting/mood: Soft polished studio lighting, clean elevated retail aesthetic.\nConstraints: Exact eight cells, exact positions, no text, no words, no numbers, no brands, no logos, no watermarks, no interface, no additional products. These are illustrative catalog concepts, not actual inventory.",
+        "layout": {
+          "columns": 4,
+          "rows": 2,
+          "order": [
+            "ivory button-up shirt",
+            "sculptural gold hoop earrings",
+            "rosewood lipstick",
+            "black dress",
+            "layered gold necklace",
+            "amber serum bottle",
+            "sandstone blazer",
+            "oat knit sweater"
+          ]
+        }
+      }
+    ]
+  },
+  "usedAsset": "catalog-sheet.png",
+  "note": "Only the illustrative catalog sheet is used by the approved Play design. The exploratory campaign image is not shipped."
+}

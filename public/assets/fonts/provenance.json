@@ -1,0 +1,19 @@
+{
+  "fonts": [
+    {
+      "family": "Geist",
+      "files": ["geist-latin.woff2"],
+      "source": "Existing local Next.js dependency cache",
+      "upstream": "https://github.com/vercel/geist-font",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "family": "Newsreader",
+      "files": ["newsreader-latin.woff2", "newsreader-latin-italic.woff2"],
+      "source": "Existing local Google Fonts cache",
+      "upstream": "https://github.com/productiontype/Newsreader",
+      "license": "SIL Open Font License 1.1"
+    }
+  ],
+  "licenseFile": "OFL.txt"
+}
